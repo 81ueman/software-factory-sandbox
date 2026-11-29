@@ -29,6 +29,8 @@ AI駆動開発・Harness Engineering・Software Factoryを、実際のプロダ�
 - [Product / MVP](docs/product.md)：プロダクトの概要、初期スコープ、将来の拡張。
 - [Engineering experiments](docs/experiments.md)：実験方針、検証テーマ、記録方法。
 
+- [Research Library](docs/research/README.md)：これまでの調査、企業事例、OSS、設計パターン、品質保証の具体例、ERP実験カタログ（参考資料）。
+
 ## 現在の状態
 
 構想・初期ドキュメントのみ。実装、技術スタック、dshの利用方法、詳細仕様はこれから決める。
